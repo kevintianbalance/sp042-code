@@ -6,4 +6,4 @@ def should_rotate(size: int, limit: int) -> bool:
         raise ValueError("size and limit must not be negative")
     if limit == 0:
         return False
-    return size > limit
+    return size >= limit
